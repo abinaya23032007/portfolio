@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* ===== GLOBAL ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:#0f172a;color:#fff;}
+
+/* ===== NAVBAR ===== */
+nav{
+  position:fixed;
+  top:0;left:0;
+  width:100%;
+  background:#020617;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 40px;
+  z-index:1000;
+}
+nav h1{color:#38bdf8;}
+nav ul{display:flex;list-style:none;}
+nav ul li{margin-left:25px;}
+nav ul li a{color:white;text-decoration:none;font-weight:bold;}
+nav ul li a:hover{color:#38bdf8;}
+
+/* ===== HERO ===== */
+.hero{
+  height:50vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(to right,#020617,#0f172a);
+}
+.hero h1{font-size:50px;}
+.hero span{color:#38bdf8;}
+.hero p{margin:15px 0;font-size:18px;}
+.hero .btn{
+  margin-top:15px;
+  padding:12px 25px;
+  background:#38bdf8;
+  color:#000;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:bold;
+}
+
+/* ===== SECTIONS ===== */
+section{padding:100px 10%;}
+section h2{text-align:center;margin-bottom:40px;font-size:36px;color:#38bdf8;}
+
+/* ===== ABOUT ===== */
+.about p{text-align:center;font-size:18px;max-width:800px;margin:auto;}
+
+/* ===== SKILLS ===== */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;}
+.skill{
+  background:#020617;
+  padding:20px;
+  text-align:center;
+  border-radius:10px;
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+.project-card{
+  background:#020617;
+  padding:20px;
+  border-radius:10px;
+}
+.project-card h3{color:#38bdf8;margin-bottom:10px;}
+
+/* ===== RESUME ===== */
+.resume{text-align:center;}
+.resume a{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 25px;
+  background:#38bdf8;
+  color:black;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:bold;
+}
+
+/* ===== CONTACT ===== */
+.contact{text-align:center;}
+.contact-icons i{
+  font-size:28px;
+  margin:15px;
+  color:#38bdf8;
+}
+a{
+  color:#8bdcff;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  nav ul{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Abinaya</h1>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Hi, I'm <span>Abinaya</span></h1>
+  
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>Hi, I'm Abinaya Marimuthu, a BCA student at Kamaraj College (Faceprep Campus). I'm passionate about expanding my skillset. Additionally, I've earned 3 certifications from Microsoft.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">Java</div>
+    <div class="skill">Python</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Student Dashboard</h3>
+      <p>Responsive dashboard using HTML, CSS, Bootstrap.</p>
+    </div>
+    <div class="project-card">
+      <h3>Event Management</h3>
+      <p>Event booking website frontend project.</p>
+    </div>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio hosted on GitHub Pages.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: abinaya56588@gmail.com</p>
+  <p>Github:<a href=https://github.com/abinaya23032007>https://github.com/abinaya23032007</a></p>
+  <p>LinkedIn:<a href="www.linkedin.com/in/abinaya-marimuthu-895b45323">www.linkedin.com/in/abinaya-marimuthu-895b45323</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+<!-- JS -->
+<script>
+/* Typing Effect */
+const text = "Web Developer | Software Engineer | Student";
+let i = 0;
+function typing(){
+  if(i < text.length){
+    document.querySelector('.typing').innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 80);
+  }
+}
+typing();
+</script>
+
+</body>
+</html>
